@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
           transition={{ delay: 0.2, duration: 0.6 }}
           className="text-6xl md:text-8xl font-black mb-6 tracking-tight leading-none"
         >
-          Salut, sunt <span className="gradient-text">Andrei.</span>
+          /.<span className="gradient-text">Andrei-CV</span>
         </motion.h1>
 
         <motion.p 
